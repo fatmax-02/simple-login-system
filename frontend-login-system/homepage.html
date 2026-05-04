@@ -1,0 +1,87 @@
+<html>
+    <style>
+        
+  #home-screen{flex-direction:column;background:#1a1a1e; min-height:100vh;display:flex; }
+  html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background: #1a1a1e;
+  overflow-x: hidden;}
+  .topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 1.5rem;background:rgba(26,26,30,0.9);border-bottom: solid rgba(255,255,255,0.08)}
+  .topbar-brand{font-family:var(--serif);font-size:20px;color:#f0efea}
+  .topbar-nav{display:flex;gap:4px}
+  .nav-link{font-size:13px;color:rgba(240,239,234,0.5);padding:6px 12px;border-radius:8px;cursor:pointer;transition:background .15s,color .15s}
+  .nav-link:hover{background:rgba(255,255,255,0.07);color:#f0efea}
+  .avatar{width:32px;height:32px;border-radius:50%;background:#3c3489;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;color:#cecbf6;cursor:pointer}
+  .home-body{flex:1;padding:2rem 1.5rem;overflow-y:auto}
+  .welcome-banner{background:rgba(255,255,255,0.05);border:0.5px solid rgba(255,255,255,0.1);border-radius:16px;padding:1.5rem;margin-bottom:1.25rem;display:flex;align-items:center;justify-content:space-between}
+  .welcome-banner h2{font-family:var(--serif);font-size:22px;font-weight:400;color:#f0efea}
+  .welcome-banner p{font-size:13px;color:rgba(240,239,234,0.45);margin-top:4px}
+  .badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:500;background:rgba(83,74,183,0.3);color:#afa9ec}
+  .stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:1.25rem}
+  .stat-card{background:rgba(255,255,255,0.05);border:0.5px solid rgba(255,255,255,0.08);border-radius:8px;padding:.875rem 1rem}
+  .stat-card .s-label{font-size:12px;color:rgba(240,239,234,0.45);margin-bottom:4px}
+  .stat-card .s-val{font-size:22px;font-weight:500;color:#f0efea}
+  .stat-card .s-sub{font-size:11px;color:rgba(240,239,234,0.3);margin-top:2px}
+  .section-title{font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:rgba(240,239,234,0.35);margin-bottom:10px}
+  .activity-list{background:rgba(255,255,255,0.04);border:0.5px solid rgba(255,255,255,0.08);border-radius:16px;overflow:hidden}
+  .activity-item{display:flex;align-items:center;gap:12px;padding:.875rem 1rem;border-bottom:0.5px solid rgba(255,255,255,0.06)}
+  .activity-item:last-child{border-bottom:none}
+  .act-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+  .act-dot.green{background:#639922}
+  .act-dot.amber{background:#ef9f27}
+  .act-dot.blue{background:#378add}
+  .act-text{flex:1;font-size:13px;color:rgba(240,239,234,0.75)}
+  .act-text strong{color:#f0efea}
+  .act-time{font-size:12px;color:rgba(240,239,234,0.3)}
+  .logout-btn{font-size:12px;color:rgba(240,239,234,0.4);cursor:pointer;padding:4px 8px;border-radius:8px;border:none;background:none;font-family:var(--sans);transition:background .15s}
+  .logout-btn:hover{background:rgba(255,255,255,0.07);color:#f0efea}
+    </style>
+<body>
+<div id="home-screen" class="screen active">
+  <div class="topbar">
+    <div class="topbar-brand">Nucleus</div>
+    <div class="topbar-nav">
+      <div class="nav-link">Dashboard</div>
+      <div class="nav-link">Projects</div>
+      <div class="nav-link">Reports</div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px">
+     
+       <a href="login.html.html">
+   <button class="logout-btn" >Sign out</button>
+</a>
+      <div class="avatar" id="avatar-initials">JD</div>
+    </div>
+  </div>
+  <div class="home-body">
+    <div class="welcome-banner">
+      <div>
+        <h2 id="welcome-name">welcome to our website!</h2>
+        <p>Here's what's happening with your workspace today.</p>
+      </div>
+      <div class="badge">Pro plan</div>
+    </div>
+    <div class="stats-row">
+      <div class="stat-card"><div class="s-label">Active projects</div><div class="s-val">12</div><div class="s-sub">3 due this week</div></div>
+      <div class="stat-card"><div class="s-label">Tasks completed</div><div class="s-val">84</div><div class="s-sub">Up 12% this month</div></div>
+      <div class="stat-card"><div class="s-label">Team members</div><div class="s-val">7</div><div class="s-sub">2 online now</div></div>
+    </div>
+    <div class="section-title">Recent activity</div>
+    <div class="activity-list">
+      <div class="activity-item"><div class="act-dot green"></div><div class="act-text">Deployment <strong>v2.4.1</strong> completed successfully</div><div class="act-time">2 min ago</div></div>
+      <div class="activity-item"><div class="act-dot amber"></div><div class="act-text">Review requested on <strong>Design System</strong> PR</div><div class="act-time">18 min ago</div></div>
+      <div class="activity-item"><div class="act-dot blue"></div><div class="act-text">New comment on <strong>Q3 Roadmap</strong></div><div class="act-time">1 hr ago</div></div>
+      <div class="activity-item"><div class="act-dot green"></div><div class="act-text">Invoice <strong>#1042</strong> marked as paid</div><div class="act-time">3 hr ago</div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+
